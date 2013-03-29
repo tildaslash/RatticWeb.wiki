@@ -5,6 +5,7 @@ What you do is your decision but a few rules always apply:
 * When in doubt, err on the side of caution
 * The physical security of the box is paramount
 * Analyse the impact and risk of a breach before deciding on actions
+
 RatticWeb is known to run on RHEL with MySQL, it will most likely also run on SQLite, Postgres and other distributions, but it doesn't get as rigorous testing.
 Software that should be installed:
 * Django 1.4.3
