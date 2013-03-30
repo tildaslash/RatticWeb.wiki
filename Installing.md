@@ -71,3 +71,49 @@ and finally to create an initial user account (Username: admin, Password: rattic
 
     cd /opt/apps/RatticWeb/
     ./manage.py demosetup
+
+## Apache setup
+First follow your distributions instructions instructions to install Apache, and your CA's instructions to setup your SSL certificates.
+The first thing you should then do is setup a redirect from HTTP to HTTPS. We use these settings on our Vagrant test boxes, but there are many ways to do it and ultimately its up to you. Replace FQDN and hostname with values appropriate to your server.
+
+    NameVirtualHost *:80
+    <VirtualHost *:80>
+       ServerName {{ FQDN }}
+       ServerAlias {{ hostname }}
+       Redirect permanent / https://{{ FQDN }}/
+    </VirtualHost>
+
+Once you have the redirect setup, configure apache to server RatticDB and its static assets as follows:
+
+    Alias /robots.txt /opt/apps/RatticWeb/static/robots.txt
+    Alias /favicon.ico /opt/apps/Ratticweb/static/favicon.ico
+    
+    AliasMatch ^/([^/]*\.css) /opt/apps/RatticWeb/static/styles/$1
+    
+    Alias /media/ /opt/apps/RatticWeb/media/
+    Alias /static/ /opt/apps/RatticWeb/static/
+    
+    <Directory /opt/apps/RatticWeb/static>
+    Order deny,allow
+    Allow from all
+    </Directory>
+    
+    <Directory /opt/apps/RatticWeb/media>
+    Order deny,allow
+    Allow from all
+    </Directory>
+    
+    WSGIScriptAlias / /opt/apps/RatticWeb/ratticweb/wsgi.py
+    WSGIPythonPath /opt/apps/RatticWeb
+    WSGIPassAuthorization On
+    
+    <Directory /opt/apps/RatticWeb/ratticweb>
+      <Files wsgi.py>
+        Order deny,allow
+        Allow from all
+      </Files>
+    </Directory>
+
+The paths should be changed if you installed RatticWeb at a different location.
+
+You should now be able to start apache, and login with the demo credentials. We suggest that you create your own account, and delete the admin user as soon as possible. Make sure that you make yourself into a staff member.
