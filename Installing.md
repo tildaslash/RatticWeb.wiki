@@ -31,6 +31,8 @@ Software that should be installed:
 
 * MySQL-python
 
+* python-markdown
+
 ## Application Install
 We suggest installing the application into /opt/apps/RatticWeb. Just extract one of the GitHub release tarballs from here ot /opt/appps to install this way: https://github.com/tildaslash/RatticWeb/tags
 
