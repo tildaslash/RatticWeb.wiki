@@ -4,3 +4,6 @@ Early on we decided to eliminate the complexity involved with encrypting passwor
 
 ## What about encryption to the client?
 We recommend that users install the server in such a way that it will only serve pages over HTTPS. This makes sure that the passwords are not visible to anyone while in transit, it also ensures that they have not changed in transit.
+
+## The documentation is wrong!
+Okay, relax, no need for exclamations. We host our documentation on GitHub in the built in Wiki section. You can view the latest documentation, and make edits where appropriate, by visiting [this page](https://github.com/tildaslash/RatticWeb/wiki). Your changes will be packaged up along with the next release of RatticWeb.
