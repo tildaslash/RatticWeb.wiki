@@ -1,4 +1,4 @@
-When designing the permission system for RatticDB we wanted it to be simple and easy to figure out. There were a few defining rules.
+When designing the permission system for RatticDB we wanted it to be simple and easy to figure out. There were a few defining rules. I would however like to stress that these rules are completely open for discussion.
 
 * No read only access. People has access to the credentials so they could potentially change them on the other end, and not be able to update the database. Additionally some systems force you to change your password after a particular time. This could potentially mean that a user cannot possibly sync the database.
 
