@@ -19,3 +19,5 @@ The permission system in RatticDB works as follows:
 * Users can add new credentials to any group they are in.
 
 * Permissions applied to the latest version of a credential affect it, and all historical versions of that credential. So people who have access now can see all historical versions, and people who do not have access cannot see any version, even ones they used to be able to see.
+
+* Tags do not have any affect on permissions, the are for organisation only.
