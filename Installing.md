@@ -57,7 +57,7 @@ By default RatticWeb runs in debug mode using an SQLite database. To configure i
     
     STATIC_ROOT = '/opt/apps/RatticWeb/static'
 
-Change the database settings to match the ones you have just created.
+If you want to configure it to use LDAP see: [[LDAP]]. Change the database settings to match the ones you have just created.
 To create and setup the database you should now run the following commands:
 
     cd /opt/apps/RatticWeb/
