@@ -16,7 +16,7 @@ The following is an example configuration file for RatticDB, add this to your lo
     AUTH_LDAP_GROUP_SEARCH = LDAPSearch("ou=django,ou=groups,dc=example,dc=com", ldap.SCOPE_SUBTREE, "(objectClass=groupOfNames)")
     AUTH_LDAP_GROUP_TYPE = GroupOfNamesType()
     
-    # How do i find staff
+    # How do I find staff
     AUTH_LDAP_STAFF_GROUP = "cn=staff,ou=groups,dc=example,dc=com"
 
 ## AUTH_LDAP_SERVER_URI
