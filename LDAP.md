@@ -19,22 +19,27 @@ The following is an example configuration file for RatticDB, add this to your lo
     # How do I find staff
     AUTH_LDAP_STAFF_GROUP = "cn=staff,ou=groups,dc=example,dc=com"
 
-## AUTH_LDAP_SERVER_URI
+## Specific Instructions
+
+* [[LDAP-ActiveDirectory]]
+
+## Settings
+### AUTH_LDAP_SERVER_URI
 This line configures the LDAP server location and connection settings. You can specify the port, whether to use SSL and other things.
 
-## AUTH_LDAP_BIND_DN
+### AUTH_LDAP_BIND_DN
 The user to bind as before the user logs in. Use this if your server does not let you search for users with an anonymous bind.
 
-## AUTH_LDAP_BIND_PASSWORD
+### AUTH_LDAP_BIND_PASSWORD
 The password for the AUTH_LDAP_BIND_DN user.
 
-## AUTH_LDAP_USER_SEARCH
+### AUTH_LDAP_USER_SEARCH
 Here you tell us how to to find the users in your LDAP database. Anyone not found by this query will not be able to login.
 
-## AUTH_LDAP_GROUP_SEARCH
+### AUTH_LDAP_GROUP_SEARCH
 Here you tell us how to find the groups that RatticDB will use.
 
-## AUTH_LDAP_GROUP_TYPE
+### AUTH_LDAP_GROUP_TYPE
 This defines the type of group that RatticDB will read. Supported groups are:
 
 * PosixGroupType
@@ -57,7 +62,7 @@ This defines the type of group that RatticDB will read. Supported groups are:
 
 Make sure you alter the import line to import the required name.
 
-## AUTH_LDAP_STAFF_GROUP
+### AUTH_LDAP_STAFF_GROUP
 People in this group will be treated as staff members and thus able to access the 'Staff Management' page and related staff functionality.
 
 
