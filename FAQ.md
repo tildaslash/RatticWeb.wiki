@@ -1,4 +1,8 @@
 # Frequently Asked Questions
+## Rattic, pfft, what kind of name is that? 
+It is the result of @zemmiph0bia watching far too much Banana's in Pyjamas as a child. 
+There was a character called 'Rat in a Hat', a dastardly fellow who used to frequently say 'Trust me, I'm a rat'. Ultimately, you store precious things in an attic and usually rats tend to reside in attics. Thus, Rattic.
+
 ## Why is there no encryption?
 Early on we decided to eliminate the complexity involved with encrypting passwords in the database on a per-row or per column method. Ultimately doing it this way would have crippled the ability to search, increased the complexity of the codebase and not gained much. This is especially true if you try to store the encryption keys on the users machine and not the server. Eventually we came to the conclusion that it was best to insist that users install their database on an encrypted volume.
 
