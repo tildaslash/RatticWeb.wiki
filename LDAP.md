@@ -67,4 +67,4 @@ Make sure you alter the import line to import the required name.
 People in this group will be treated as staff members and thus able to access the 'Staff Management' page and related staff functionality.
 
 ### AUTH_LDAP_ALLOW_PASSWORD_CHANGE
-If your LDAP server does not allow users to change their own passwords according to RFC3062 you should set this to False. If you want users to be able to change their LDAP passwords then you should set it to True. The default is True.
+If your LDAP server does not allow users to change their own passwords according to RFC3062 you should set this to False. If you want users to be able to change their LDAP passwords then you should set it to True. The default is True, if LDAP is not enabled the setting is ignored and password changes are always allowed.
