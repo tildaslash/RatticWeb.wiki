@@ -22,6 +22,7 @@ The following is an example configuration file for RatticDB, add this to your lo
 ## Specific Instructions
 
 * [[LDAP-ActiveDirectory]]
+* [[LDAP-389DS]]
 
 ## Settings
 ### AUTH_LDAP_SERVER_URI
