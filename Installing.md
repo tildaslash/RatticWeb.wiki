@@ -34,11 +34,11 @@ Software that should be installed:
 * python-markdown
 
 ## Application Install
-We suggest installing the application into /opt/apps/RatticWeb. Just extract one of the GitHub release tarballs from here ot /opt/appps to install this way: https://github.com/tildaslash/RatticWeb/tags
+We suggest installing the application into /opt/apps/RatticWeb. Just extract one of the GitHub release tarballs from here to /opt/apps to install this way: https://github.com/tildaslash/RatticWeb/tags
 
 You should then create a directory for the static web files to go, we suggest /opt/apps/RatticWeb/static.
 
-You also need to setup a database for RatticDB, simply start MySQL and create a database, user and password. Grant the user permission to the database. Remember the password you'll need it later.
+You also need to setup a database for RatticDB, simply start MySQL and create a database, user and password. Grant the user permission to the database. Remember the password; you'll need it later.
 
 By default RatticWeb runs in debug mode using an SQLite database. To configure it create a /opt/apps/RatticWeb/ratticweb/local_settings.py file with the following contents:
 
@@ -75,7 +75,7 @@ and finally to create an initial user account (Username: admin, Password: rattic
     ./manage.py demosetup
 
 ## Apache setup
-First follow your distributions instructions instructions to install Apache, and your CA's instructions to setup your SSL certificates.
+First follow your distribution's instructions to install Apache, and your CA's instructions to setup your SSL certificates.
 The first thing you should then do is setup a redirect from HTTP to HTTPS. We use these settings on our Vagrant test boxes, but there are many ways to do it and ultimately its up to you. Replace FQDN and hostname with values appropriate to your server.
 
     NameVirtualHost *:80
@@ -85,7 +85,7 @@ The first thing you should then do is setup a redirect from HTTP to HTTPS. We us
        Redirect permanent / https://{{ FQDN }}/
     </VirtualHost>
 
-Once you have the redirect setup, configure apache to server RatticDB and its static assets as follows:
+Once you have the redirect setup, configure Apache to serve RatticDB and its static assets as follows:
 
     Alias /robots.txt /opt/apps/RatticWeb/static/robots.txt
     Alias /favicon.ico /opt/apps/Ratticweb/static/favicon.ico
@@ -118,4 +118,4 @@ Once you have the redirect setup, configure apache to server RatticDB and its st
 
 The paths should be changed if you installed RatticWeb at a different location.
 
-You should now be able to start apache, and login with the demo credentials. We suggest that you create your own account, and delete the admin user as soon as possible. Make sure that you make yourself into a staff member.
+You should now be able to start Apache, and login with the demo credentials. We suggest that you create your own account and delete the admin user as soon as possible. Make sure that you make yourself into a staff member.
