@@ -41,6 +41,7 @@ You should then create a directory for the static web files to go, we suggest /o
 You also need to setup a database for RatticDB, simply start MySQL and create a database, user and password. Grant the user permission to the database. Remember the password; you'll need it later.
 
 By default RatticWeb runs in debug mode using an SQLite database. To configure it create a /opt/apps/RatticWeb/conf/local.cfg file with the following contents:
+
     [ratticweb]
     debug = False
     
