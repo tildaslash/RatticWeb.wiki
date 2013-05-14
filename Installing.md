@@ -40,22 +40,21 @@ You should then create a directory for the static web files to go, we suggest /o
 
 You also need to setup a database for RatticDB, simply start MySQL and create a database, user and password. Grant the user permission to the database. Remember the password; you'll need it later.
 
-By default RatticWeb runs in debug mode using an SQLite database. To configure it create a /opt/apps/RatticWeb/ratticweb/local_settings.py file with the following contents:
+By default RatticWeb runs in debug mode using an SQLite database. To configure it create a /opt/apps/RatticWeb/conf/local.cfg file with the following contents:
+    [ratticweb]
+    debug = False
+    
+    [filepaths]
+    static = /opt/apps/RatticWeb/static
+    
+    [database]
+    engine = django.db.backends.mysql
+    name = rattic
+    user = root
+    password =
+    host =
+    port =
 
-    DEBUG = False
-    
-    DATABASES = {
-        'default': {
-            'ENGINE': 'django.db.backends.mysql', # Add 'postgresql_psycopg2', 'postgresql', 'mysql', 'sqlite3' or 'oracle'.
-            'NAME': 'rattic',                      # Or path to database file if using sqlite3.
-            'USER': 'rattic',                      # Not used with sqlite3.
-            'PASSWORD': 'allthepass',                  # Not used with sqlite3.
-            'HOST': '',                      # Set to empty string for localhost. Not used with sqlite3.
-            'PORT': '',                      # Set to empty string for default. Not used with sqlite3.
-        }
-    }
-    
-    STATIC_ROOT = '/opt/apps/RatticWeb/static'
 
 If you want to configure it to use LDAP see: [[LDAP]]. Change the database settings to match the ones you have just created.
 To create and setup the database you should now run the following commands:
