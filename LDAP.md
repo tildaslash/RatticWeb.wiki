@@ -1,23 +1,22 @@
 # LDAP Support
 
-The following is an example configuration file for RatticDB. Add this to your local_settings.py file. 
+The following is an example configuration file for RatticDB. Add this to your local.cfg file. 
 
-    from django_auth_ldap.config import LDAPSearch, GroupOfNamesType
-    
+    [ldap]
     # LDAP server details
-    AUTH_LDAP_SERVER_URI="ldap://localhost"
-    AUTH_LDAP_BIND_DN = ""
-    AUTH_LDAP_BIND_PASSWORD = ""
+    uri = ldap://localhost
     
     # User parameters
-    AUTH_LDAP_USER_SEARCH = LDAPSearch("ou=users,dc=example,dc=com", ldap.SCOPE_SUBTREE, "(uid=%(user)s)")    
+    userbase = ou=users,dc=example,dc=com
+    userfilter = (uid=%(user)s)
 
     # Set up the basic group parameters.
-    AUTH_LDAP_GROUP_SEARCH = LDAPSearch("ou=django,ou=groups,dc=example,dc=com", ldap.SCOPE_SUBTREE, "(objectClass=groupOfNames)")
-    AUTH_LDAP_GROUP_TYPE = GroupOfNamesType()
+    groupbase = ou=django,ou=groups,dc=example,dc=com
+    groupfilter = (objectClass=groupOfNames)
+    grouptype = GroupOfNamesType
     
     # How do I find staff
-    AUTH_LDAP_STAFF_GROUP = "cn=staff,ou=groups,dc=example,dc=com"
+    staff = cn=staff,ou=groups,dc=example,dc=com
 
 ## Specific Instructions
 
