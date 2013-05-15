@@ -71,3 +71,12 @@ People in this group will be treated as staff members and thus able to access th
 
 ### allowpasschange
 If your LDAP server does not allow users to change their own passwords according to RFC3062 you should set this to False. If you want users to be able to change their LDAP passwords then you should set it to True. The default is False. If LDAP is not enabled the setting is ignored and password changes are always allowed.
+
+### requirecert
+Set to true to attempt to validate the certificate of the LDAP server against the system CA bundle. Set False to simply accept any certificate presented. This can obviously affect security.
+
+### referrals
+Whether to accept referrals from the LDAP server.
+
+### starttls
+Connect to the LDAP server and attept security using the STARTTLS method.
