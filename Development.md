@@ -7,9 +7,9 @@ Change into the source dir
 
 `cd RatticWeb`
 
-Make sure you have the MySQL development libraries installed
+Make sure you have development libraries installed
 
-`sudo yum install mysql-devel`
+`sudo yum install mysql-devel openldap-devel`
 
 Create a virtualenv for Rattic
 
