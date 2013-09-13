@@ -49,7 +49,7 @@ Clone the help files
 
 Configure RatticWeb Help
 
-    cat > conf/local.cfg <<EOF
+    cat > RatticWeb/conf/local.cfg <<EOF
     [filepaths]
     help = ../RatticWeb.wiki
     EOF
