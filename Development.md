@@ -40,3 +40,16 @@ Start the server
 `./manage.py runserver`
 
 Browse to <http://127.0.0.1:8000/>
+
+# Help files
+Clone the help files
+
+    cd ..
+    git clone git@github.com:tildaslash/RatticWeb.wiki.git
+
+Configure RatticWeb Help
+
+    cat > conf/local.cfg <<EOF
+    [filepaths]
+    help = ../RatticWeb.wiki
+    EOF
