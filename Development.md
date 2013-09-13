@@ -22,3 +22,21 @@ Activate the virtualenv
 Install dependencies with pip
 
 `pip install -r requirements.txt`
+
+Confirm that your environment is working as expected
+
+`./runtests.sh`
+
+Create the database files
+
+`./manage.py runserver`
+
+Run DB migrations
+
+`./manage.py migrate`
+
+Start the server
+
+`./manage.py runserver`
+
+Browse to <http://127.0.0.1:8000/>
