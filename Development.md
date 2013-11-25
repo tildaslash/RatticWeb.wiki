@@ -28,8 +28,7 @@ Confirm that your environment is working as expected
 `./runtests.sh`
 
 Create the database files
-
-`./manage.py runserver`
+`./manage syncdb` 
 
 Run DB migrations
 
