@@ -4,7 +4,7 @@ It is the result of @zemmiph0bia watching far too much "Bananas in Pyjamas" as a
 There was a character called 'Rat in a Hat', a dastardly fellow who used to frequently say 'Trust me, I'm a rat'. Ultimately, you store precious things in an attic and usually rats tend to reside in attics. Thus, Rattic.
 
 ## Why is there no encryption?
-Early on we decided to eliminate the complexity involved with encrypting passwords in the database on a per-row or per column method. Ultimately doing it this way would have crippled the ability to search, increased the complexity of the codebase and not gained much. This is especially true if you try to store the encryption keys on the user's machine and not the server. Eventually we came to the conclusion that it was best to insist that users install their database on an encrypted volume.
+This is such a common question we made a whole page to answer it. See [[RatticDB-and-Encryption]]
 
 ## What about encryption to the client?
 We recommend that users install the server in such a way that it will only serve pages over HTTPS. This makes sure that the passwords are not visible to anyone while in transit, and also ensures that they have not changed in transit.
