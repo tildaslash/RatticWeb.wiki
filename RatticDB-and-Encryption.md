@@ -6,10 +6,14 @@ We could add a configuration option in RatticDB that causes the password fields 
 
 Other issues also arise:
 * This doesn't protect against a compromise of the machine as the key can be found in the application settings, or python can be used to import RatticDB's own libraries and force it to decrypt the password.
-* Since RatticDB would be able to decrypt the password, a security flaw inside RatticDB would have access to the decrpyted passwords anyway.
+* Since RatticDB would be able to decrypt the password, a security flaw inside RatticDB would have access to the decrypted passwords anyway.
 * The complexity of RatticDB is increased with little benefit.
 
 ## Host Proof Encryption
-Host proof involves encrypting the passwords before they are sent to the RatticDB server in such a way that the server does not know how to decrypt it. In theory this prevents
+Host proof involves encrypting the passwords before they are sent to the RatticDB server in such a way that the server does not know how to decrypt it. This would work by having each client generate a public and private key, the public key is then submitted to the RatticDB server. When a users creates or edits a password RatticDB will fetch all the public keys of the users who will have access and encrypts the passwords with them. In theory this prevents a compromise of the server from revealing any passwords. One big issue here is that via the web interface all the code that the web browsers execute comes from the RatticDB server itself. This means that a compromise of the RatticDB server would allow people to inject javascript into the client pages which sends the passwords to another location.
 
-**TODO**
+Other issues also arise:
+* The complexity of RatticDB would be significantly increased without a similar increase in security.
+* None of the encrypted fields would be able to be searched, unless it happens on the client.
+* Changes to access can only be performed by a client that has access to the password in question. This breaks LDAP access control using groups.
+* The RatticDB server would not be able to verify or change passwords that have been set. These are features that we plan to implement in the future.
