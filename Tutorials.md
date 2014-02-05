@@ -1,0 +1,1 @@
+* [[RatticDB on Ubuntu 12.04 and integration with Zentyal via OpenLDAP]]
