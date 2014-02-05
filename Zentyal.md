@@ -1,4 +1,3 @@
-
      [ldap]
      # LDAP server details, note the port setting, this is important for Zentyal
      uri = ldap://HOST:390
@@ -13,7 +12,7 @@
      
      # Set up the basic group parameters.
      groupbase = ou=Groups,dc=company,dc=com
-     groupfilter = (objectClass=groupOfNames)
+     groupfilter = (objectClass=zentyalDistributionGroup)
      grouptype = GroupOfNamesType
      
      # How do I find staff
