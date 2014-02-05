@@ -216,7 +216,7 @@ Here are my local.cfg settings (I have changed identifiable information, that is
      
      # Set up the basic group parameters.
      groupbase = ou=Groups,dc=company,dc=com
-     groupfilter = (objectClass=groupOfNames)
+     groupfilter = (objectClass=zentyalDistributionGroup)
      grouptype = GroupOfNamesType
      
      # How do I find staff
