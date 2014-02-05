@@ -23,7 +23,7 @@ Secure MySQL:
 `/usr/bin/mysql_secure_installation `
 
 Now we can use pip to install all python related stuff:
-`pip install Django python-ldap django-auth-ldap django-tastypie south django-user-sessions django-otp django-two-factor-auth`
+`pip install Django python-ldap django-auth-ldap django-tastypie south django-user-sessions django-otp django-two-factor-auth markdown`
 
 
 Prepare the folders and download Rattic:
