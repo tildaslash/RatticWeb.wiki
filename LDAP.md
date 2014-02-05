@@ -22,6 +22,7 @@ The following is an example configuration file for RatticDB. Add this to your lo
 
 * [[LDAP-ActiveDirectory]]
 * [[LDAP-389DS]]
+* [[Zentyal]]
 
 ## Settings
 ### uri
