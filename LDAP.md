@@ -30,7 +30,7 @@ This line configures the LDAP server location and connection settings. You can s
 ### binddn
 The user to bind as before the user logs in. Use this if your server does not let you search for users with an anonymous bind.
 
-### bindpass
+### bindpw
 The password for the AUTH_LDAP_BIND_DN user.
 
 ### userbase
