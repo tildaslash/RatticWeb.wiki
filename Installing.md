@@ -107,6 +107,7 @@ Once you have the redirect setup, configure Apache to serve RatticDB and its sta
     
     WSGIScriptAlias / /opt/apps/RatticWeb/ratticweb/wsgi.py
     WSGIPythonPath /opt/apps/RatticWeb
+    WSGIPythonHome /opt/apps/RatticWeb
     WSGIPassAuthorization On
     
     <Directory /opt/apps/RatticWeb/ratticweb>
