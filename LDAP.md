@@ -80,4 +80,4 @@ Set to true to attempt to validate the certificate of the LDAP server against th
 Whether to accept referrals from the LDAP server.
 
 ### starttls
-Connect to the LDAP server and attept security using the STARTTLS method.
+Connect to the LDAP server and attempt security using the STARTTLS method.
