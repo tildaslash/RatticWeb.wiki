@@ -4,7 +4,7 @@ It is the result of @zemmiph0bia watching far too much "Bananas in Pyjamas" as a
 There was a character called 'Rat in a Hat', a dastardly fellow who used to frequently say 'Trust me, I'm a rat'. Ultimately, you store precious things in an attic and usually rats tend to reside in attics. Thus, Rattic.
 
 ## Why is there no encryption?
-This is such a common question we made a whole page to answer it. See [[RatticDB-and-Encryption]]
+Ultimately RatticDB is a password manager and has to be able to return the passwords as they are originally entered. To keep your passwords secure we make sure that they are only made available to users who you wish to see them. For our opinions on this topic see [[RatticDB-and-Encryption]] or for a healthy dose of outside opinion see [this Information Security StackExchange post](http://security.stackexchange.com/questions/50888/ratticdb-for-passwords-is-not-encrypted-is-this-good-approach/50908).
 
 ## What about encryption to the client?
 We recommend that users install the server in such a way that it will only serve pages over HTTPS. This makes sure that the passwords are not visible to anyone while in transit, and also ensures that they have not changed in transit.
