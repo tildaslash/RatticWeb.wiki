@@ -23,6 +23,6 @@
 
 Now this will not work right away because Zentyal is blocking port 390, lets add the exception to the firewall:
 
-Go to “Gateway”, “Firewall”, “Packet Filter”, “Filtering rules from internal networks to Zentyal”, “Configure rules”
+Go to "Gateway", "Firewall", "Packet Filter", "Filtering rules from internal networks to Zentyal", "Configure rules"
 
-You will notice there is one rule with a red sign, click on “Edit” and change “Decision” from “DENY” to “ACCEPT”, click “Save changes”.
+You will notice there is one rule with a red sign, click on "Edit" and change "Decision" from "DENY" to "ACCEPT", click "Save changes".
