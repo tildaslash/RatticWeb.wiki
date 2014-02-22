@@ -11,27 +11,15 @@ What you do is your decision but a few rules always apply:
 
 
 RatticWeb is known to run on RHEL with MySQL, it will most likely also run on SQLite, Postgres and other distributions, but it doesn't get as rigorous testing.
-Software that should be installed:
+Software that should be installed as is its required by pip:
 
-* Django 1.4.3
+* GCC
 
-* Django South 0.7.6
+* mysql-devel
 
-* Django Tastypie 0.9.12
+* openssl-devel
 
-* PyCrypto
-
-* Apache
-
-* mod_ssl
-
-* mod_wsgi
-
-* MySQL
-
-* MySQL-python
-
-* python-markdown
+* openldap-devel
 
 ## Application Install
 We suggest installing the application into /opt/apps/RatticWeb. Just extract one of the GitHub release tarballs from here to /opt/apps to install this way: https://github.com/tildaslash/RatticWeb/tags
@@ -44,6 +32,7 @@ By default RatticWeb runs in debug mode using an SQLite database. To configure i
 
     [ratticweb]
     debug = False
+    secretkey = [enter a some random secret data]
     
     [filepaths]
     static = /opt/apps/RatticWeb/static
@@ -106,9 +95,12 @@ Once you have the redirect setup, configure Apache to serve RatticDB and its sta
     </Directory>
     
     WSGIScriptAlias / /opt/apps/RatticWeb/ratticweb/wsgi.py
-    WSGIPythonPath /opt/apps/RatticWeb
-    WSGIPythonHome /opt/apps/RatticWeb
     WSGIPassAuthorization On
+
+    WSGISocketPrefix run/wsgi
+    WSGIDaemonProcess rattic processes=2 threads=25 home=/opt/apps/RatticWeb/ python-path=/opt/apps/RatticWeb display-name=%{GROUP}
+    WSGIProcessGroup rattic
+
     
     <Directory /opt/apps/RatticWeb/ratticweb>
       <Files wsgi.py>
