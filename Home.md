@@ -4,7 +4,6 @@
 * [[FAQ]]
 * [[Permissions]]
 * [[LDAP]]
-* [[Tutorials]]
 
 ### What is RatticDB?
 RatticDB is a open source Django based password management service. It has been designed from the ground up to be simple to use so that you can spend more time worrying about other things. Human being management has been simplified with a simple ACL scheme and a handy tool that helps you figure out which passwords to change when users exit or change teams. There is an API for access by outside programs, and audit logs to ensure full accountability. We have also included a "Change Queue" so that you can track which passwords need to be changed, and when.
