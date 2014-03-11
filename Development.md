@@ -49,6 +49,10 @@ Clone the help files
 Configure RatticWeb Help
 
     cat > RatticWeb/conf/local.cfg <<EOF
+    [ratticweb]
+    secretkey = [ENTER SOMETHING RANDOM HERE]
+    debug = true
+    
     [filepaths]
     help = ../RatticWeb.wiki
     EOF
