@@ -5,7 +5,7 @@ Here is an example config for 389 Directory Server (formerly Fedora Directory Se
     # LDAP Settings
     requirecert = False
     starttls = True
-    uri = "ldap://ldap.example.com:389"
+    uri = ldap://ldap.example.com:389
     userbase = ou=people,dc=example,dc=com
     userfilter = (uid=%(user)s)
     groupbase = ou=groups,dc=example,dc=com
