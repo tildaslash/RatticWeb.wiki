@@ -11,7 +11,7 @@ Make sure you have development libraries installed
 
 `sudo yum install mysql-devel openldap-devel python-devel python-virtualenv libxml2-devel libxslt-devel`
 
-Create a virtualenv for Rattic
+Create a virtualenv for Rattic. (n.b. Don't put the virtualenv directory inside the RatticWeb directory -- this breaks the code style tests, as they process all code under the RatticWeb directory.)
 
 `virtualenv ~/venv/RatticWeb`
 
@@ -21,14 +21,25 @@ Activate the virtualenv
 
 Install dependencies with pip
 
-`pip install -r requirements.txt`
+`pip install -r requirements-mysql.txt -r requirements-dev.txt`
+
+Configure Rattic
+
+    cat > conf/local.cfg <<EOF
+    [ratticweb]
+    secretkey = [ENTER SOMETHING RANDOM HERE]
+    debug = true
+    
+    [filepaths]
+    help = ../RatticWeb.wiki
+    EOF
 
 Confirm that your environment is working as expected
 
 `./runtests.sh`
 
 Create the database files
-`./manage syncdb` 
+`./manage.py syncdb` 
 
 Run DB migrations
 
@@ -45,14 +56,3 @@ Clone the help files
 
     cd ..
     git clone git@github.com:tildaslash/RatticWeb.wiki.git
-
-Configure RatticWeb Help
-
-    cat > RatticWeb/conf/local.cfg <<EOF
-    [ratticweb]
-    secretkey = [ENTER SOMETHING RANDOM HERE]
-    debug = true
-    
-    [filepaths]
-    help = ../RatticWeb.wiki
-    EOF
