@@ -9,7 +9,7 @@ Change into the source dir
 
 Make sure you have development libraries installed
 
-`sudo yum install mysql-devel openldap-devel`
+`sudo yum install mysql-devel openldap-devel python-devel python-virtualenv libxml2-devel libxslt-devel`
 
 Create a virtualenv for Rattic
 
