@@ -39,6 +39,7 @@ Confirm that your environment is working as expected
 `./runtests.sh`
 
 Create the database files
+
 `./manage.py syncdb` 
 
 Run DB migrations
