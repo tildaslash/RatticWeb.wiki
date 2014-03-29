@@ -37,6 +37,7 @@ By default RatticWeb runs in debug mode using an SQLite database. To configure i
     [ratticweb]
     debug = False
     secretkey = [enter a some random secret data]
+    hostname = demo.rattic.org
     
     [filepaths]
     static = /opt/apps/RatticWeb/static
