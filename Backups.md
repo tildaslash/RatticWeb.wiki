@@ -26,9 +26,9 @@ If you would like the backup uploaded to S3 you can give the bucket name here. D
 ## Usage
 The first thing to do when running the RatticDB backup is to make sure you are in the RatticDB python environment. If you deployed with the Ansible scripts in `docs/ansible` then simply do this:
 
-source /opt/apps/RatticWeb.venv/bin/activate
+    source /opt/apps/RatticWeb.venv/bin/activate
 
 Then all you need to do is run the backup script, assuming that you already have AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY in your environment or have configured your AWS credentials another way.
 
-cd /opt/apps/RatticWeb
-./manage.py backup
+    cd /opt/apps/RatticWeb
+    ./manage.py backup
