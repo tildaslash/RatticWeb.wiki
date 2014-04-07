@@ -1,7 +1,5 @@
 # Backups
 
-**Note:** Backups in v1.0.0 are currently affected by [Issue 239](https://github.com/tildaslash/RatticWeb/issues/239). We expect to have this fixed in v1.0.1.
-
 RatticWeb includes a command that makes it easy to make backups and restore. Backups are encrypted using GPG. Though it is possible to make backups without encryption it is not supported and is an exercise left to the reader. 
 
 ## Configuration
