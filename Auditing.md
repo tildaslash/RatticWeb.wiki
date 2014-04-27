@@ -10,9 +10,13 @@ This is when the credential was originally added to the RatticDB database. This 
 
 ### Only Metadata Changed
 This audit record notes that the password was changed, however only metadata fields were changed. For example if only the description field were changed. The following fields are counted as metadata:
+
 * Description
+
 * Group
+
 * Tags
+
 * Icon
 
 ### Changed
