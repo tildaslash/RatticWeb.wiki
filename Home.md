@@ -3,6 +3,7 @@
 * [[Installing]]
 * [[FAQ]]
 * [[Permissions]]
+* [[Auditing]]
 * [[LDAP]]
 * [[Backups]]
 
