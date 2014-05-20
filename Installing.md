@@ -117,3 +117,29 @@ Once you have the redirect setup, configure Apache to serve RatticDB and its sta
 The paths should be changed if you installed RatticWeb at a different location.
 
 You should now be able to start Apache, and login with the demo credentials. We suggest that you create your own account and delete the admin user as soon as possible. Make sure that you make yourself into a staff member.
+
+## Upgrading
+
+Upgrading RatticDB is quite simple, you mostly follow the same steps you would to install. Follow these <few> steps:
+
+* Update the RatticDB files. This can be done by repeating the steps you used when installing. Take care to ensure that files that have been deleted between versions get deleted. As an example if you run RatticDB from a git checkout you could do the following:
+
+     ```
+     git fetch
+     git checkout v1.1.0
+     ```
+
+* Install the pip requirements. This is done exactly the same way as when you originally installed it. If you are using globally installed pip modules the following command will work, if you are using a python virtualenv you will need to enter that environment first.
+
+     ```
+     pip install -r requirements-mysql.txt
+     ```
+
+* Finally you need to run the RatticDB setup scripts. To run these simply change to the directory where RatticDB is installed and run them. If you are scripting this process you may wish to add `--noinput` so that they do not prompt for information.
+
+     ```
+     ./manage.py syncdb
+     ./manage.py migrate
+     ./manage.py collectstatic
+     ```
+
