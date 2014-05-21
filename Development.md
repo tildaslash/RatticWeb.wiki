@@ -46,6 +46,10 @@ Run DB migrations
 
 `./manage.py migrate`
 
+Create a default user
+
+`./manage.py demosetup`
+
 Start the server
 
 `./manage.py runserver`
