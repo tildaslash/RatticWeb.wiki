@@ -54,7 +54,7 @@ Start the server
 
 `./manage.py runserver`
 
-Browse to <http://127.0.0.1:8000/>
+Browse to <http://127.0.0.1:8000/> (default credentials are admin/rattic)
 
 # Help files
 Clone the help files
