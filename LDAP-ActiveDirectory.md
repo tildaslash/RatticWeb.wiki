@@ -6,7 +6,7 @@ Here is an example config for Active Directory 2012. You will need to have creat
     # LDAP Settings
     uri = ldap://windows01
     binddn = rattic@win.int.tildaslash.com
-    bindpass = R4tticP4ss
+    bindpw = R4tticP4ss
     userbase = cn=users,dc=win,dc=int,dc=tildaslash,dc=com
     userfilter = (sAMAccountName=%(user)s)
     groupbase = cn=users,dc=win,dc=int,dc=tildaslash,dc=com
