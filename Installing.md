@@ -102,7 +102,6 @@ Once you have the redirect setup, configure Apache to serve RatticDB and its sta
     WSGIScriptAlias / /opt/apps/RatticWeb/ratticweb/wsgi.py
     WSGIPassAuthorization On
 
-    WSGISocketPrefix run/wsgi
     WSGIDaemonProcess rattic processes=2 threads=25 home=/opt/apps/RatticWeb/ python-path=/opt/apps/RatticWeb display-name=%{GROUP}
     WSGIProcessGroup rattic
 
