@@ -12,3 +12,5 @@ RatticDB is a open source Django based password management service. It has been 
 
 ### How is RatticDB made?
 When designing RatticDB we made some very specific design decisions. We didn't include encryption in the application at all. Encryption is not easy to do right, increses complexiy and the application needs to be able to decrypt the passwords somehow anyway. We do recomend that you install it in such a way that the database is on an encrypted filesystem. We also tried to make the ACL system as simple as possible, passwords belong to a single group, and users can be in any number of groups. There is also a tagging system so that passwords can be organised in several different organisation schemes.
+
+We would also like to extend our deepest thanks to all the [[RatticDB Contributors]]. Without their help none of this would be possible.
