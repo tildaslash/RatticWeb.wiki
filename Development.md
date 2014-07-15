@@ -11,6 +11,9 @@ Make sure you have development libraries installed
 
 `sudo yum install mysql-devel openldap-devel python-devel python-virtualenv libxml2-devel libxslt-devel`
 
+On Debian based systems:
+`aptitude install libxml2-dev libxslt-dev libldap2-dev libsasl2-dev libmysqlclient-dev python-dev`
+
 Create a virtualenv for Rattic. (n.b. Don't put the virtualenv directory inside the RatticWeb directory -- this breaks the code style tests, as they process all code under the RatticWeb directory.)
 
 `virtualenv ~/venv/RatticWeb`
