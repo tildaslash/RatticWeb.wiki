@@ -22,11 +22,12 @@ Software that should be installed as is its required by pip:
 * openldap-devel
 
 You will also want:
-*python-devel
 
-*libxml2-devel
+* python-devel
 
-*libxslt-devel
+* libxml2-devel
+
+* libxslt-devel
 
 Once you have these installed you can install all the python modules required. You can choose to do this within a virtualenv if you like, just make sure you add it to the python-path in the apache config below. You install the python modules with this command:
 
