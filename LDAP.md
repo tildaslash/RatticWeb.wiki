@@ -81,3 +81,6 @@ Whether to accept referrals from the LDAP server.
 
 ### starttls
 Connect to the LDAP server and attempt security using the STARTTLS method.
+
+### debuglevel
+The default debugging level is `WARNING`, you can set it to `INFO` or `DEBUG` to get more logging around the LDAP configuration.
