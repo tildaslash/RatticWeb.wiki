@@ -90,7 +90,7 @@ The first thing you should then do is setup a redirect from HTTP to HTTPS. We us
 Once you have the redirect setup, configure Apache to serve RatticDB and its static assets as follows:
 
     Alias /robots.txt /opt/apps/RatticWeb/static/robots.txt
-    Alias /favicon.ico /opt/apps/Ratticweb/static/favicon.ico
+    Alias /favicon.ico /opt/apps/RatticWeb/static/favicon.ico
     
     AliasMatch ^/([^/]*\.css) /opt/apps/RatticWeb/static/styles/$1
     
@@ -122,6 +122,8 @@ Once you have the redirect setup, configure Apache to serve RatticDB and its sta
     </Directory>
 
 The paths should be changed if you installed RatticWeb at a different location.
+
+If the rewrite to https isn't working for you, make sure to enable mod_rewrite for apache, as on some systems it isn't enabled by default.
 
 You should now be able to start Apache, and login with the demo credentials. We suggest that you create your own account and delete the admin user as soon as possible. Make sure that you make yourself into a staff member.
 
