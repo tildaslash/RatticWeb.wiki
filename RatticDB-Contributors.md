@@ -6,6 +6,8 @@ RatticDB is the combined product of the work of many people. I would like to ext
 
 * [Stephanie Liu](https://twitter.com/stephiedooo)
 
+## Translators
+
 ## Code Contributors
 
 * [Daniel Hall](http://www.danielhall.me/)
