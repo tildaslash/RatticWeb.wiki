@@ -40,11 +40,11 @@ You should then create a directory for the static web files to go, we suggest /o
 
 You also need to setup a database for RatticDB, simply start MySQL and create a database, user and password. Grant the user permission to the database. Remember the password; you'll need it later.
 
-By default RatticWeb runs in debug mode using an SQLite database. To configure it create a /opt/apps/RatticWeb/conf/local.cfg file with the following contents:
+By default RatticWeb runs in debug mode using an SQLite database. To change this and configure the MySQL connection, create a /opt/apps/RatticWeb/conf/local.cfg file with the following contents:
 
     [ratticweb]
     debug = False
-    secretkey = [enter a some random secret data]
+    secretkey = [enter a string of random secret data]
     hostname = demo.rattic.org
     
     [filepaths]
@@ -59,7 +59,8 @@ By default RatticWeb runs in debug mode using an SQLite database. To configure i
     port =
 
 
-If you want to configure it to use LDAP see: [[LDAP]]. Change the database settings to match the ones you have just created.
+Change the database settings to match the ones you have just created. If you want to configure RatticWeb to use LDAP, see [[LDAP]].  
+
 To create and setup the database you should now run the following commands:
 
     cd /opt/apps/RatticWeb/
@@ -76,8 +77,10 @@ and finally to create an initial user account (Username: admin, Password: rattic
     cd /opt/apps/RatticWeb/
     ./manage.py demosetup
 
+You should also look at the settings in /opt/apps/RatticWeb/conf/default.cfg as you might want to adjust some of these, particularly the time zone.
+
 ## Apache setup
-First follow your distribution's instructions to install Apache, and your CA's instructions to setup your SSL certificates.
+First follow your distribution's instructions to install Apache, and your CA's instructions to setup your SSL certificates. You also need to install the libapache2-mod-wsgi package.
 The first thing you should then do is setup a redirect from HTTP to HTTPS. We use these settings on our Vagrant test boxes, but there are many ways to do it and ultimately its up to you. Replace FQDN and hostname with values appropriate to your server.
 
     NameVirtualHost *:80
@@ -144,7 +147,7 @@ Upgrading RatticDB is quite simple, you mostly follow the same steps you would t
      pip install -r requirements-mysql.txt
      ```
 
-* Finally you need to run the RatticDB setup scripts. To run these simply change to the directory where RatticDB is installed and run them. If you are scripting this process you may wish to add `--noinput` so that they do not prompt for information.
+* Finally you need to run the RatticDB setup scripts. To do so, simply change to the directory where RatticDB is installed and run them. If you are scripting this process, you may wish to add `--noinput` so that they do not prompt for information.
 
      ```
      ./manage.py syncdb
