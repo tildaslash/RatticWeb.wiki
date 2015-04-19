@@ -67,6 +67,10 @@ To create and setup the database you should now run the following commands:
     ./manage.py syncdb --noinput
     ./manage.py migrate --all
 
+to build the language files:
+
+    ./manage.py compilemessages
+
 and to populate the static files directory:
 
     cd /opt/apps/RatticWeb/
