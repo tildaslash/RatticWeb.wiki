@@ -34,4 +34,6 @@ RatticDB is the combined product of the work of many people. I would like to ext
 
 * [Christoph Herzog](http://theduke.at/)
 
+* Guillaume Simon (http://krds.com)
+
 If you believe that you or someone you know is missing from this list please feel free to add them.
