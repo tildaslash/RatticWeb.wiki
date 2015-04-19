@@ -26,7 +26,7 @@ RatticDB is the combined product of the work of many people. I would like to ext
 
 * Rob Lazzurs
 
-* Steven Moore
+* Stephen Moore
 
 * [@mozillazg](https://github.com/mozillazg)
 
