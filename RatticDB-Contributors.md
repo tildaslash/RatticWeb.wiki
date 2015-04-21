@@ -36,4 +36,6 @@ RatticDB is the combined product of the work of many people. I would like to ext
 
 * [Guillaume Simon](http://krds.com/)
 
+* Mike Ray
+
 If you believe that you or someone you know is missing from this list please feel free to add them.
