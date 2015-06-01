@@ -31,7 +31,7 @@ You will also want:
 
 Once you have these installed you can install all the python modules required. You can choose to do this within a virtualenv if you like, just make sure you add it to the python-path in the apache config below. You install the python modules with this command:
 
-    pip install -r requirements_mysql.txt
+    pip install -r requirements-mysql.txt
 
 ## Application Install
 We suggest installing the application into /opt/apps/RatticWeb. Just extract one of the GitHub release tarballs from here to /opt/apps to install this way: https://github.com/tildaslash/RatticWeb/tags
