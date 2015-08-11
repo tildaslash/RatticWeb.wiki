@@ -9,6 +9,7 @@ RatticDB is the combined product of the work of many people. I would like to ext
 ## Translators
 
 * [Daniele Scasciafratte](http://mte90.net)
+* [Facundo Acevedo](https://github.com/FacundoAcevedo)
 
 ## Code Contributors
 
