@@ -13,7 +13,7 @@ Make sure you have development libraries installed
 
 On Debian based systems:
 
-`sudo aptitude install libxml2-dev libxslt-dev libldap2-dev libsasl2-dev libmysqlclient-dev python-dev`
+`sudo aptitude install libxml2-dev libxslt-dev libldap2-dev python-virtualenv libsasl2-dev libmysqlclient-dev python-dev`
 
 Create a virtualenv for Rattic. (n.b. Don't put the virtualenv directory inside the RatticWeb directory -- this breaks the code style tests, as they process all code under the RatticWeb directory.)
 
